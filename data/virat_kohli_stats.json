@@ -1,7 +1,7 @@
 {
   "player": "Virat Kohli",
   "profile_url": "https://www.cricbuzz.com/profiles/1413/virat-kohli",
-  "last_updated": "2026-11-13T13:21:13.832Z",
+  "last_updated": "2026-11-15T12:54:38.061Z",
   "stats": {
     "test": {
       "matches": 123,
@@ -20,13 +20,13 @@
       "doubleCenturies": 7
     },
     "odi": {
-      "matches": 320,
-      "innings": 308,
-      "runs": 15190,
-      "ballsFaced": 16073,
+      "matches": 321,
+      "innings": 309,
+      "runs": 15195,
+      "ballsFaced": 16080,
       "highestScore": "183",
-      "average": 58.42,
-      "strikeRate": 94.51,
+      "average": 58.22,
+      "strikeRate": 94.5,
       "notOuts": 48,
       "fours": 1416,
       "sixes": 183,
